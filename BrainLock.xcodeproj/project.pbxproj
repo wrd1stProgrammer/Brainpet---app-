@@ -1,0 +1,1830 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000101 /* BrainLockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* BrainLockApp.swift */; };
+		000000000000000000000102 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* AppRootView.swift */; };
+		000000000000000000000103 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* Assets.xcassets */; };
+		000000000000000000000104 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* Preview Assets.xcassets */; };
+		000000000000000000000105 /* ScreenTimeBlocker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* ScreenTimeBlocker.swift */; };
+		000000000000000000000106 /* AppLocalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000011 /* AppLocalizer.swift */; };
+		000000000000000000000107 /* BrainSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000012 /* BrainSessionStore.swift */; };
+		000000000000000000000108 /* BlockingInterventionPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000013 /* BlockingInterventionPreview.swift */; };
+		000000000000000000000109 /* BrainLockNotificationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000014 /* BrainLockNotificationCoordinator.swift */; };
+		000000000000000000000110 /* BlockingRulesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000015 /* BlockingRulesStore.swift */; };
+		000000000000000000000111 /* DetoxModeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000016 /* DetoxModeStore.swift */; };
+		000000000000000000000112 /* BlockingRulesModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000017 /* BlockingRulesModels.swift */; };
+		000000000000000000000113 /* BlockingRulesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000018 /* BlockingRulesViews.swift */; };
+		000000000000000000000114 /* AuthGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000019 /* AuthGateView.swift */; };
+		000000000000000000000115 /* AuthStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000020 /* AuthStore.swift */; };
+		000000000000000000000116 /* SupabaseSyncStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000022 /* SupabaseSyncStore.swift */; };
+		000000000000000000000117 /* BrainLockUnlockReason.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000023 /* BrainLockUnlockReason.swift */; };
+		000000000000000000000118 /* BrainLockPatternInsightEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000024 /* BrainLockPatternInsightEngine.swift */; };
+		650F405863A18136EBF7E856 /* brainpet_onboarding1.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 4C1721470AB4DE6081FFFB30 /* brainpet_onboarding1.mp4 */; };
+		C0DEC0DE0000000000001001 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C0DEC0DE0000000000001002 /* PrivacyInfo.xcprivacy */; };
+		8FE8AC7C2F988565001E0EEB /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE8AC7B2F988564001E0EEB /* ManagedSettings.framework */; };
+		8FE8AC7E2F988565001E0EEB /* ManagedSettingsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE8AC7D2F988565001E0EEB /* ManagedSettingsUI.framework */; };
+		8FE8AC862F988565001E0EEB /* BrainLockShieldConfiguration.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8FE8AC792F988564001E0EEB /* BrainLockShieldConfiguration.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8FE8AC912F98859E001E0EEB /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE8AC7B2F988564001E0EEB /* ManagedSettings.framework */; };
+		8FE8AC992F98859E001E0EEB /* BrainLockShieldAction.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8FE8AC902F98859E001E0EEB /* BrainLockShieldAction.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8FE8ACA42F9885DF001E0EEB /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE8ACA32F9885DF001E0EEB /* DeviceActivity.framework */; };
+		8FE8ACAC2F9885DF001E0EEB /* BrainLockDeviceActivityMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8FE8ACA22F9885DF001E0EEB /* BrainLockDeviceActivityMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8FE8ACB02F98859E001E0EEB /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE8ACA32F9885DF001E0EEB /* DeviceActivity.framework */; };
+		8FE8ACB12F9885DF001E0EEB /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE8AC7B2F988564001E0EEB /* ManagedSettings.framework */; };
+		8FE8AD5D2F990000001E0EEB /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE8ACA32F9885DF001E0EEB /* DeviceActivity.framework */; };
+		8FE8AD5E2F990000001E0EEB /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE8AC7B2F988564001E0EEB /* ManagedSettings.framework */; };
+		8FE8AE012F9B0000001E0EEB /* RevenueCatSubscriptionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FE8AE002F9B0000001E0EEB /* RevenueCatSubscriptionStore.swift */; };
+		8FE8AE032F9B0000001E0EEB /* TemporaryRevenueCatPaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FE8AE022F9B0000001E0EEB /* TemporaryRevenueCatPaywallView.swift */; };
+		8FE8AE062F9B0000001E0EEB /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 8FE8AE052F9B0000001E0EEB /* RevenueCat */; };
+		8FE8AF102F9C1000001E0EEB /* beforeafter.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FE8AF002F9C1000001E0EEB /* beforeafter.png */; };
+		8FE8AF112F9C1000001E0EEB /* notebook.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FE8AF012F9C1000001E0EEB /* notebook.png */; };
+		8FE8AF122F9C1000001E0EEB /* studing.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FE8AF022F9C1000001E0EEB /* studing.png */; };
+		8FE8AF132F9C1000001E0EEB /* detox.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FE8AF032F9C1000001E0EEB /* detox.png */; };
+		8FE8AF142F9C1000001E0EEB /* paywall.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FE8AF042F9C1000001E0EEB /* paywall.png */; };
+		8FE8B0082F9D1000001E0EEB /* BrainLockWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8FE8B0012F9D1000001E0EEB /* BrainLockWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8FE8B1002FA20000001E0EEB /* BlockingAppGroupStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FE8B1012FA20000001E0EEB /* BlockingAppGroupStore.swift */; };
+		8FE8B2012FA40000001E0EEB /* brainstar.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FE8B2052FA40000001E0EEB /* brainstar.png */; };
+		8FE8B2022FA40000001E0EEB /* harvard.svg.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FE8B2062FA40000001E0EEB /* harvard.svg.png */; };
+		8FE8B2032FA40000001E0EEB /* oxford.svg.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FE8B2072FA40000001E0EEB /* oxford.svg.png */; };
+		8FE8B2042FA40000001E0EEB /* cambridge.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FE8B2082FA40000001E0EEB /* cambridge.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8FE8AC842F988565001E0EEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000402 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FE8AC782F988564001E0EEB;
+			remoteInfo = BrainLockShieldConfiguration;
+		};
+		8FE8AC972F98859E001E0EEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000402 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FE8AC8F2F98859E001E0EEB;
+			remoteInfo = BrainLockShieldAction;
+		};
+		8FE8ACAA2F9885DF001E0EEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000402 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FE8ACA12F9885DF001E0EEB;
+			remoteInfo = BrainLockDeviceActivityMonitor;
+		};
+		8FE8AD5A2F990000001E0EEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000402 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FE8AD522F990000001E0EEB;
+			remoteInfo = BrainLockDeviceActivityReport;
+		};
+		8FE8B0092F9D1000001E0EEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000402 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FE8B0002F9D1000001E0EEB;
+			remoteInfo = BrainLockWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8FE8AC872F988565001E0EEB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8FE8AC862F988565001E0EEB /* BrainLockShieldConfiguration.appex in Embed Foundation Extensions */,
+				8FE8ACAC2F9885DF001E0EEB /* BrainLockDeviceActivityMonitor.appex in Embed Foundation Extensions */,
+				8FE8AC992F98859E001E0EEB /* BrainLockShieldAction.appex in Embed Foundation Extensions */,
+				8FE8B0082F9D1000001E0EEB /* BrainLockWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* BrainLock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BrainLock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000002 /* BrainLockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrainLockApp.swift; sourceTree = "<group>"; };
+		000000000000000000000003 /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
+		000000000000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000005 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		000000000000000000000006 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		000000000000000000000007 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		000000000000000000000008 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		000000000000000000000009 /* ScreenTimeBlocker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeBlocker.swift; sourceTree = "<group>"; };
+		000000000000000000000010 /* BrainLock.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BrainLock.entitlements; sourceTree = "<group>"; };
+		000000000000000000000011 /* AppLocalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLocalizer.swift; sourceTree = "<group>"; };
+		000000000000000000000012 /* BrainSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrainSessionStore.swift; sourceTree = "<group>"; };
+		000000000000000000000013 /* BlockingInterventionPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockingInterventionPreview.swift; sourceTree = "<group>"; };
+		000000000000000000000014 /* BrainLockNotificationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrainLockNotificationCoordinator.swift; sourceTree = "<group>"; };
+		000000000000000000000015 /* BlockingRulesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockingRulesStore.swift; sourceTree = "<group>"; };
+		000000000000000000000016 /* DetoxModeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetoxModeStore.swift; sourceTree = "<group>"; };
+		000000000000000000000017 /* BlockingRulesModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockingRulesModels.swift; sourceTree = "<group>"; };
+		000000000000000000000018 /* BlockingRulesViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockingRulesViews.swift; sourceTree = "<group>"; };
+		000000000000000000000019 /* AuthGateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthGateView.swift; sourceTree = "<group>"; };
+		000000000000000000000020 /* AuthStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthStore.swift; sourceTree = "<group>"; };
+		000000000000000000000021 /* Secrets.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig.example; sourceTree = "<group>"; };
+		000000000000000000000022 /* SupabaseSyncStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseSyncStore.swift; sourceTree = "<group>"; };
+		000000000000000000000023 /* BrainLockUnlockReason.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrainLockUnlockReason.swift; sourceTree = "<group>"; };
+		000000000000000000000024 /* BrainLockPatternInsightEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrainLockPatternInsightEngine.swift; sourceTree = "<group>"; };
+		4C1721470AB4DE6081FFFB30 /* brainpet_onboarding1.mp4 */ = {isa = PBXFileReference; includeInIndex = 1; path = brainpet_onboarding1.mp4; sourceTree = "<group>"; };
+		C0DEC0DE0000000000001002 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		8FE8AC792F988564001E0EEB /* BrainLockShieldConfiguration.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BrainLockShieldConfiguration.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FE8AC7B2F988564001E0EEB /* ManagedSettings.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettings.framework; path = System/Library/Frameworks/ManagedSettings.framework; sourceTree = SDKROOT; };
+		8FE8AC7D2F988565001E0EEB /* ManagedSettingsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettingsUI.framework; path = System/Library/Frameworks/ManagedSettingsUI.framework; sourceTree = SDKROOT; };
+		8FE8AC902F98859E001E0EEB /* BrainLockShieldAction.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BrainLockShieldAction.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FE8ACA22F9885DF001E0EEB /* BrainLockDeviceActivityMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BrainLockDeviceActivityMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FE8ACA32F9885DF001E0EEB /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		8FE8AD272F98D27A001E0EEB /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
+		8FE8AD532F990000001E0EEB /* BrainLockDeviceActivityReport.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BrainLockDeviceActivityReport.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FE8AE002F9B0000001E0EEB /* RevenueCatSubscriptionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RevenueCatSubscriptionStore.swift; sourceTree = "<group>"; };
+		8FE8AE022F9B0000001E0EEB /* TemporaryRevenueCatPaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemporaryRevenueCatPaywallView.swift; sourceTree = "<group>"; };
+		8FE8AF002F9C1000001E0EEB /* beforeafter.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beforeafter.png; sourceTree = SOURCE_ROOT; };
+		8FE8AF012F9C1000001E0EEB /* notebook.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = notebook.png; sourceTree = SOURCE_ROOT; };
+		8FE8AF022F9C1000001E0EEB /* studing.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = studing.png; sourceTree = SOURCE_ROOT; };
+		8FE8AF032F9C1000001E0EEB /* detox.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = detox.png; sourceTree = SOURCE_ROOT; };
+		8FE8AF042F9C1000001E0EEB /* paywall.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = paywall.png; sourceTree = SOURCE_ROOT; };
+		8FE8B0012F9D1000001E0EEB /* BrainLockWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BrainLockWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FE8B1012FA20000001E0EEB /* BlockingAppGroupStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockingAppGroupStore.swift; sourceTree = "<group>"; };
+		8FE8B2052FA40000001E0EEB /* brainstar.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = assets/brainstar.png; sourceTree = SOURCE_ROOT; };
+		8FE8B2062FA40000001E0EEB /* harvard.svg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = assets/harvard.svg.png; sourceTree = SOURCE_ROOT; };
+		8FE8B2072FA40000001E0EEB /* oxford.svg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = assets/oxford.svg.png; sourceTree = SOURCE_ROOT; };
+		8FE8B2082FA40000001E0EEB /* cambridge.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = assets/cambridge.png; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		8FE8AC8A2F988565001E0EEB /* Exceptions for "BrainLockShieldConfiguration" folder in "BrainLockShieldConfiguration" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8FE8AC782F988564001E0EEB /* BrainLockShieldConfiguration */;
+		};
+		8FE8AC9A2F98859E001E0EEB /* Exceptions for "BrainLockShieldAction" folder in "BrainLockShieldAction" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8FE8AC8F2F98859E001E0EEB /* BrainLockShieldAction */;
+		};
+		8FE8ACAD2F9885DF001E0EEB /* Exceptions for "BrainLockDeviceActivityMonitor" folder in "BrainLockDeviceActivityMonitor" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8FE8ACA12F9885DF001E0EEB /* BrainLockDeviceActivityMonitor */;
+		};
+		8FE8AD512F990000001E0EEB /* Exceptions for "BrainLockDeviceActivityReport" folder in "BrainLockDeviceActivityReport" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8FE8AD522F990000001E0EEB /* BrainLockDeviceActivityReport */;
+		};
+		8FE8B0022F9D1000001E0EEB /* Exceptions for "BrainLockWidget" folder in "BrainLockWidget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8FE8B0002F9D1000001E0EEB /* BrainLockWidget */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		8FE8AC7F2F988565001E0EEB /* BrainLockShieldConfiguration */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8FE8AC8A2F988565001E0EEB /* Exceptions for "BrainLockShieldConfiguration" folder in "BrainLockShieldConfiguration" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = BrainLockShieldConfiguration;
+			sourceTree = "<group>";
+		};
+		8FE8AC922F98859E001E0EEB /* BrainLockShieldAction */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8FE8AC9A2F98859E001E0EEB /* Exceptions for "BrainLockShieldAction" folder in "BrainLockShieldAction" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = BrainLockShieldAction;
+			sourceTree = "<group>";
+		};
+		8FE8ACA52F9885DF001E0EEB /* BrainLockDeviceActivityMonitor */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8FE8ACAD2F9885DF001E0EEB /* Exceptions for "BrainLockDeviceActivityMonitor" folder in "BrainLockDeviceActivityMonitor" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = BrainLockDeviceActivityMonitor;
+			sourceTree = "<group>";
+		};
+		8FE8AD502F990000001E0EEB /* BrainLockDeviceActivityReport */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8FE8AD512F990000001E0EEB /* Exceptions for "BrainLockDeviceActivityReport" folder in "BrainLockDeviceActivityReport" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = BrainLockDeviceActivityReport;
+			sourceTree = "<group>";
+		};
+		8FE8B0032F9D1000001E0EEB /* BrainLockWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8FE8B0022F9D1000001E0EEB /* Exceptions for "BrainLockWidget" folder in "BrainLockWidget" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = BrainLockWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000302 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FE8AE062F9B0000001E0EEB /* RevenueCat in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8AC762F988564001E0EEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FE8AC7C2F988565001E0EEB /* ManagedSettings.framework in Frameworks */,
+				8FE8AC7E2F988565001E0EEB /* ManagedSettingsUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8AC8D2F98859E001E0EEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FE8ACB02F98859E001E0EEB /* DeviceActivity.framework in Frameworks */,
+				8FE8AC912F98859E001E0EEB /* ManagedSettings.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8AC9F2F9885DF001E0EEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FE8ACA42F9885DF001E0EEB /* DeviceActivity.framework in Frameworks */,
+				8FE8ACB12F9885DF001E0EEB /* ManagedSettings.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8AD552F990000001E0EEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FE8AD5D2F990000001E0EEB /* DeviceActivity.framework in Frameworks */,
+				8FE8AD5E2F990000001E0EEB /* ManagedSettings.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8B0042F9D1000001E0EEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000201 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000203 /* BrainLock */,
+				000000000000000000000213 /* Config */,
+				000000000000000000000214 /* Docs */,
+				000000000000000000000215 /* Scripts */,
+				000000000000000000000216 /* Tests */,
+				8FE8AC7F2F988565001E0EEB /* BrainLockShieldConfiguration */,
+				8FE8AC922F98859E001E0EEB /* BrainLockShieldAction */,
+				8FE8ACA52F9885DF001E0EEB /* BrainLockDeviceActivityMonitor */,
+				8FE8AD502F990000001E0EEB /* BrainLockDeviceActivityReport */,
+				8FE8B0032F9D1000001E0EEB /* BrainLockWidget */,
+				8FE8AC7A2F988564001E0EEB /* Frameworks */,
+				000000000000000000000202 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000202 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* BrainLock.app */,
+				8FE8AC792F988564001E0EEB /* BrainLockShieldConfiguration.appex */,
+				8FE8AC902F98859E001E0EEB /* BrainLockShieldAction.appex */,
+				8FE8ACA22F9885DF001E0EEB /* BrainLockDeviceActivityMonitor.appex */,
+				8FE8AD532F990000001E0EEB /* BrainLockDeviceActivityReport.appex */,
+				8FE8B0012F9D1000001E0EEB /* BrainLockWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000203 /* BrainLock */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000204 /* App */,
+				000000000000000000000205 /* Core */,
+				00000000000000000000020A /* Features */,
+				00000000000000000000020B /* Shared */,
+				00000000000000000000020E /* Resources */,
+				000000000000000000000212 /* Supporting */,
+			);
+			path = BrainLock;
+			sourceTree = "<group>";
+		};
+		000000000000000000000204 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000002 /* BrainLockApp.swift */,
+				000000000000000000000019 /* AuthGateView.swift */,
+				8FE8AE022F9B0000001E0EEB /* TemporaryRevenueCatPaywallView.swift */,
+				000000000000000000000003 /* AppRootView.swift */,
+				000000000000000000000017 /* BlockingRulesModels.swift */,
+				000000000000000000000018 /* BlockingRulesViews.swift */,
+				000000000000000000000013 /* BlockingInterventionPreview.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		000000000000000000000205 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000206 /* Extensions */,
+				000000000000000000000207 /* Models */,
+				000000000000000000000208 /* Services */,
+				000000000000000000000209 /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		000000000000000000000206 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		000000000000000000000207 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		000000000000000000000208 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000011 /* AppLocalizer.swift */,
+				000000000000000000000020 /* AuthStore.swift */,
+				000000000000000000000022 /* SupabaseSyncStore.swift */,
+				8FE8AE002F9B0000001E0EEB /* RevenueCatSubscriptionStore.swift */,
+				000000000000000000000012 /* BrainSessionStore.swift */,
+				000000000000000000000023 /* BrainLockUnlockReason.swift */,
+				000000000000000000000024 /* BrainLockPatternInsightEngine.swift */,
+				000000000000000000000014 /* BrainLockNotificationCoordinator.swift */,
+				8FE8B1012FA20000001E0EEB /* BlockingAppGroupStore.swift */,
+				000000000000000000000015 /* BlockingRulesStore.swift */,
+				000000000000000000000016 /* DetoxModeStore.swift */,
+				000000000000000000000009 /* ScreenTimeBlocker.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		000000000000000000000209 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		00000000000000000000020A /* Features */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		00000000000000000000020B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000020C /* Components */,
+				00000000000000000000020D /* Theme */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		00000000000000000000020C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		00000000000000000000020D /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		00000000000000000000020E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000004 /* Assets.xcassets */,
+				8FE8AF002F9C1000001E0EEB /* beforeafter.png */,
+				8FE8AF012F9C1000001E0EEB /* notebook.png */,
+				8FE8AF022F9C1000001E0EEB /* studing.png */,
+				8FE8AF032F9C1000001E0EEB /* detox.png */,
+				8FE8AF042F9C1000001E0EEB /* paywall.png */,
+				8FE8B2052FA40000001E0EEB /* brainstar.png */,
+				8FE8B2062FA40000001E0EEB /* harvard.svg.png */,
+				8FE8B2072FA40000001E0EEB /* oxford.svg.png */,
+				8FE8B2082FA40000001E0EEB /* cambridge.png */,
+				000000000000000000000210 /* Preview Content */,
+				4C1721470AB4DE6081FFFB30 /* brainpet_onboarding1.mp4 */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		000000000000000000000210 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000005 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		000000000000000000000212 /* Supporting */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000010 /* BrainLock.entitlements */,
+				C0DEC0DE0000000000001002 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Supporting;
+			sourceTree = "<group>";
+		};
+		000000000000000000000213 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				8FE8AD272F98D27A001E0EEB /* Secrets.xcconfig */,
+				000000000000000000000006 /* Base.xcconfig */,
+				000000000000000000000007 /* Debug.xcconfig */,
+				000000000000000000000008 /* Release.xcconfig */,
+				000000000000000000000021 /* Secrets.xcconfig.example */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		000000000000000000000214 /* Docs */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Docs;
+			sourceTree = "<group>";
+		};
+		000000000000000000000215 /* Scripts */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Scripts;
+			sourceTree = "<group>";
+		};
+		000000000000000000000216 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000217 /* BrainLockTests */,
+				000000000000000000000218 /* BrainLockUITests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000217 /* BrainLockTests */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = BrainLockTests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000218 /* BrainLockUITests */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = BrainLockUITests;
+			sourceTree = "<group>";
+		};
+		8FE8AC7A2F988564001E0EEB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8FE8AC7B2F988564001E0EEB /* ManagedSettings.framework */,
+				8FE8AC7D2F988565001E0EEB /* ManagedSettingsUI.framework */,
+				8FE8ACA32F9885DF001E0EEB /* DeviceActivity.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000401 /* BrainLock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000501 /* Build configuration list for PBXNativeTarget "BrainLock" */;
+			buildPhases = (
+				000000000000000000000301 /* Sources */,
+				000000000000000000000302 /* Frameworks */,
+				000000000000000000000303 /* Resources */,
+				8FE8AC872F988565001E0EEB /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8FE8AC852F988565001E0EEB /* PBXTargetDependency */,
+				8FE8AC982F98859E001E0EEB /* PBXTargetDependency */,
+				8FE8ACAB2F9885DF001E0EEB /* PBXTargetDependency */,
+				8FE8B00A2F9D1000001E0EEB /* PBXTargetDependency */,
+			);
+			name = BrainLock;
+			packageProductDependencies = (
+				8FE8AE052F9B0000001E0EEB /* RevenueCat */,
+			);
+			productName = BrainLock;
+			productReference = 000000000000000000000001 /* BrainLock.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8FE8AC782F988564001E0EEB /* BrainLockShieldConfiguration */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FE8AC8B2F988565001E0EEB /* Build configuration list for PBXNativeTarget "BrainLockShieldConfiguration" */;
+			buildPhases = (
+				8FE8AC752F988564001E0EEB /* Sources */,
+				8FE8AC762F988564001E0EEB /* Frameworks */,
+				8FE8AC772F988564001E0EEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8FE8AC7F2F988565001E0EEB /* BrainLockShieldConfiguration */,
+			);
+			name = BrainLockShieldConfiguration;
+			productName = BrainLockShieldConfiguration;
+			productReference = 8FE8AC792F988564001E0EEB /* BrainLockShieldConfiguration.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8FE8AC8F2F98859E001E0EEB /* BrainLockShieldAction */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FE8AC9B2F98859E001E0EEB /* Build configuration list for PBXNativeTarget "BrainLockShieldAction" */;
+			buildPhases = (
+				8FE8AC8C2F98859E001E0EEB /* Sources */,
+				8FE8AC8D2F98859E001E0EEB /* Frameworks */,
+				8FE8AC8E2F98859E001E0EEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8FE8AC922F98859E001E0EEB /* BrainLockShieldAction */,
+			);
+			name = BrainLockShieldAction;
+			productName = BrainLockShieldAction;
+			productReference = 8FE8AC902F98859E001E0EEB /* BrainLockShieldAction.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8FE8ACA12F9885DF001E0EEB /* BrainLockDeviceActivityMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FE8ACAE2F9885DF001E0EEB /* Build configuration list for PBXNativeTarget "BrainLockDeviceActivityMonitor" */;
+			buildPhases = (
+				8FE8AC9E2F9885DF001E0EEB /* Sources */,
+				8FE8AC9F2F9885DF001E0EEB /* Frameworks */,
+				8FE8ACA02F9885DF001E0EEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8FE8ACA52F9885DF001E0EEB /* BrainLockDeviceActivityMonitor */,
+			);
+			name = BrainLockDeviceActivityMonitor;
+			productName = BrainLockDeviceActivityMonitor;
+			productReference = 8FE8ACA22F9885DF001E0EEB /* BrainLockDeviceActivityMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8FE8AD522F990000001E0EEB /* BrainLockDeviceActivityReport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FE8AD572F990000001E0EEB /* Build configuration list for PBXNativeTarget "BrainLockDeviceActivityReport" */;
+			buildPhases = (
+				8FE8AD542F990000001E0EEB /* Sources */,
+				8FE8AD552F990000001E0EEB /* Frameworks */,
+				8FE8AD562F990000001E0EEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8FE8AD502F990000001E0EEB /* BrainLockDeviceActivityReport */,
+			);
+			name = BrainLockDeviceActivityReport;
+			productName = BrainLockDeviceActivityReport;
+			productReference = 8FE8AD532F990000001E0EEB /* BrainLockDeviceActivityReport.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8FE8B0002F9D1000001E0EEB /* BrainLockWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FE8B00D2F9D1000001E0EEB /* Build configuration list for PBXNativeTarget "BrainLockWidget" */;
+			buildPhases = (
+				8FE8B0062F9D1000001E0EEB /* Sources */,
+				8FE8B0042F9D1000001E0EEB /* Frameworks */,
+				8FE8B0052F9D1000001E0EEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8FE8B0032F9D1000001E0EEB /* BrainLockWidget */,
+			);
+			name = BrainLockWidget;
+			productName = BrainLockWidget;
+			productReference = 8FE8B0012F9D1000001E0EEB /* BrainLockWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000402 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					000000000000000000000401 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					8FE8AC782F988564001E0EEB = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					8FE8AC8F2F98859E001E0EEB = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					8FE8ACA12F9885DF001E0EEB = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					8FE8AD522F990000001E0EEB = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					8FE8B0002F9D1000001E0EEB = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000502 /* Build configuration list for PBXProject "BrainLock" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000201;
+			packageReferences = (
+				8FE8AE042F9B0000001E0EEB /* XCRemoteSwiftPackageReference "purchases-ios-spm" */,
+			);
+			productRefGroup = 000000000000000000000202 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000401 /* BrainLock */,
+				8FE8AC782F988564001E0EEB /* BrainLockShieldConfiguration */,
+				8FE8AC8F2F98859E001E0EEB /* BrainLockShieldAction */,
+				8FE8ACA12F9885DF001E0EEB /* BrainLockDeviceActivityMonitor */,
+				8FE8AD522F990000001E0EEB /* BrainLockDeviceActivityReport */,
+				8FE8B0002F9D1000001E0EEB /* BrainLockWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000303 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000103 /* Assets.xcassets in Resources */,
+				000000000000000000000104 /* Preview Assets.xcassets in Resources */,
+				8FE8AF102F9C1000001E0EEB /* beforeafter.png in Resources */,
+				8FE8AF112F9C1000001E0EEB /* notebook.png in Resources */,
+				8FE8AF122F9C1000001E0EEB /* studing.png in Resources */,
+				8FE8AF132F9C1000001E0EEB /* detox.png in Resources */,
+				8FE8AF142F9C1000001E0EEB /* paywall.png in Resources */,
+				8FE8B2012FA40000001E0EEB /* brainstar.png in Resources */,
+				8FE8B2022FA40000001E0EEB /* harvard.svg.png in Resources */,
+				8FE8B2032FA40000001E0EEB /* oxford.svg.png in Resources */,
+				8FE8B2042FA40000001E0EEB /* cambridge.png in Resources */,
+				650F405863A18136EBF7E856 /* brainpet_onboarding1.mp4 in Resources */,
+				C0DEC0DE0000000000001001 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8AC772F988564001E0EEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8AC8E2F98859E001E0EEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8ACA02F9885DF001E0EEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8AD562F990000001E0EEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8B0052F9D1000001E0EEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000301 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000101 /* BrainLockApp.swift in Sources */,
+				000000000000000000000114 /* AuthGateView.swift in Sources */,
+				8FE8AE032F9B0000001E0EEB /* TemporaryRevenueCatPaywallView.swift in Sources */,
+				000000000000000000000102 /* AppRootView.swift in Sources */,
+				000000000000000000000112 /* BlockingRulesModels.swift in Sources */,
+				000000000000000000000113 /* BlockingRulesViews.swift in Sources */,
+				000000000000000000000108 /* BlockingInterventionPreview.swift in Sources */,
+				000000000000000000000106 /* AppLocalizer.swift in Sources */,
+				000000000000000000000115 /* AuthStore.swift in Sources */,
+				000000000000000000000116 /* SupabaseSyncStore.swift in Sources */,
+				8FE8AE012F9B0000001E0EEB /* RevenueCatSubscriptionStore.swift in Sources */,
+				000000000000000000000107 /* BrainSessionStore.swift in Sources */,
+				000000000000000000000117 /* BrainLockUnlockReason.swift in Sources */,
+				000000000000000000000118 /* BrainLockPatternInsightEngine.swift in Sources */,
+				000000000000000000000109 /* BrainLockNotificationCoordinator.swift in Sources */,
+				8FE8B1002FA20000001E0EEB /* BlockingAppGroupStore.swift in Sources */,
+				000000000000000000000110 /* BlockingRulesStore.swift in Sources */,
+				000000000000000000000111 /* DetoxModeStore.swift in Sources */,
+				000000000000000000000105 /* ScreenTimeBlocker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8AC752F988564001E0EEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8AC8C2F98859E001E0EEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8AC9E2F9885DF001E0EEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8AD542F990000001E0EEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8B0062F9D1000001E0EEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8FE8AC852F988565001E0EEB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8FE8AC782F988564001E0EEB /* BrainLockShieldConfiguration */;
+			targetProxy = 8FE8AC842F988565001E0EEB /* PBXContainerItemProxy */;
+		};
+		8FE8AC982F98859E001E0EEB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8FE8AC8F2F98859E001E0EEB /* BrainLockShieldAction */;
+			targetProxy = 8FE8AC972F98859E001E0EEB /* PBXContainerItemProxy */;
+		};
+		8FE8ACAB2F9885DF001E0EEB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8FE8ACA12F9885DF001E0EEB /* BrainLockDeviceActivityMonitor */;
+			targetProxy = 8FE8ACAA2F9885DF001E0EEB /* PBXContainerItemProxy */;
+		};
+		8FE8B00A2F9D1000001E0EEB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8FE8B0002F9D1000001E0EEB /* BrainLockWidget */;
+			targetProxy = 8FE8B0092F9D1000001E0EEB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000601 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000007 /* Debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BrainLock/Supporting/BrainLock.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BrainLock/Supporting/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainPet;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		000000000000000000000602 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000008 /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BrainLock/Supporting/BrainLock.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BrainLock/Supporting/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainPet;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		000000000000000000000603 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000006 /* Base.xcconfig */;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		000000000000000000000604 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000006 /* Base.xcconfig */;
+			buildSettings = {
+			};
+			name = Release;
+		};
+		8FE8AC882F988565001E0EEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = BrainLockShieldConfiguration/BrainLockShieldConfiguration.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BrainLockShieldConfiguration/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainLockShieldConfiguration;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.brainlock.app.BrainLockShieldConfiguration;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8FE8AC892F988565001E0EEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = BrainLockShieldConfiguration/BrainLockShieldConfiguration.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BrainLockShieldConfiguration/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainLockShieldConfiguration;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.brainlock.app.BrainLockShieldConfiguration;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8FE8AC9C2F98859E001E0EEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = BrainLockShieldAction/BrainLockShieldAction.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BrainLockShieldAction/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainLockShieldAction;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.brainlock.app.BrainLockShieldAction;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8FE8AC9D2F98859E001E0EEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = BrainLockShieldAction/BrainLockShieldAction.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BrainLockShieldAction/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainLockShieldAction;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.brainlock.app.BrainLockShieldAction;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8FE8ACAF2F9885DF001E0EEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = BrainLockDeviceActivityMonitor/BrainLockDeviceActivityMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BrainLockDeviceActivityMonitor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainLockDeviceActivityMonitor;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.brainlock.app.BrainLockDeviceActivityMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8FE8ACB02F9885DF001E0EEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = BrainLockDeviceActivityMonitor/BrainLockDeviceActivityMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BrainLockDeviceActivityMonitor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainLockDeviceActivityMonitor;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.brainlock.app.BrainLockDeviceActivityMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8FE8AD582F990000001E0EEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = BrainLockDeviceActivityReport/BrainLockDeviceActivityReport.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BrainLockDeviceActivityReport/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainLockDeviceActivityReport;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.brainlock.app.BrainLockDeviceActivityReport;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8FE8AD592F990000001E0EEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = BrainLockDeviceActivityReport/BrainLockDeviceActivityReport.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BrainLockDeviceActivityReport/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainLockDeviceActivityReport;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.brainlock.app.BrainLockDeviceActivityReport;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8FE8B00B2F9D1000001E0EEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = BrainLockWidget/BrainLockWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BrainLockWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainPet;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.brainlock.app.BrainLockWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8FE8B00C2F9D1000001E0EEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = BrainLockWidget/BrainLockWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = U9QTM9L965;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BrainLockWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BrainPet;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.brainlock.app.BrainLockWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000501 /* Build configuration list for PBXNativeTarget "BrainLock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000601 /* Debug */,
+				000000000000000000000602 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000502 /* Build configuration list for PBXProject "BrainLock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000603 /* Debug */,
+				000000000000000000000604 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FE8AC8B2F988565001E0EEB /* Build configuration list for PBXNativeTarget "BrainLockShieldConfiguration" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FE8AC882F988565001E0EEB /* Debug */,
+				8FE8AC892F988565001E0EEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FE8AC9B2F98859E001E0EEB /* Build configuration list for PBXNativeTarget "BrainLockShieldAction" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FE8AC9C2F98859E001E0EEB /* Debug */,
+				8FE8AC9D2F98859E001E0EEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FE8ACAE2F9885DF001E0EEB /* Build configuration list for PBXNativeTarget "BrainLockDeviceActivityMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FE8ACAF2F9885DF001E0EEB /* Debug */,
+				8FE8ACB02F9885DF001E0EEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FE8AD572F990000001E0EEB /* Build configuration list for PBXNativeTarget "BrainLockDeviceActivityReport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FE8AD582F990000001E0EEB /* Debug */,
+				8FE8AD592F990000001E0EEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FE8B00D2F9D1000001E0EEB /* Build configuration list for PBXNativeTarget "BrainLockWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FE8B00B2F9D1000001E0EEB /* Debug */,
+				8FE8B00C2F9D1000001E0EEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8FE8AE042F9B0000001E0EEB /* XCRemoteSwiftPackageReference "purchases-ios-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios-spm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.43.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8FE8AE052F9B0000001E0EEB /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8FE8AE042F9B0000001E0EEB /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCat;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 000000000000000000000402 /* Project object */;
+}

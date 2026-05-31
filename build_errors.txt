@@ -1,0 +1,8 @@
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:E59745E8-0493-4D21-A73A-5B8C299D4D45, OS:18.2, name:iphone 16 pro }
+{ platform:iOS Simulator, arch:x86_64, id:E59745E8-0493-4D21-A73A-5B8C299D4D45, OS:18.2, name:iphone 16 pro }
+warning: not stripping binary because it is signed: /Users/sikgates/Library/Developer/Xcode/DerivedData/BrainLock-gojrjaofctxfwxeuhbjqxyvlfsjp/Build/Products/Debug-iphonesimulator/BrainLockShieldAction.appex/BrainLockShieldAction (in target 'BrainLock' from project 'BrainLock')
+warning: not stripping binary because it is signed: /Users/sikgates/Library/Developer/Xcode/DerivedData/BrainLock-gojrjaofctxfwxeuhbjqxyvlfsjp/Build/Products/Debug-iphonesimulator/BrainLockShieldConfiguration.appex/BrainLockShieldConfiguration (in target 'BrainLock' from project 'BrainLock')
+warning: not stripping binary because it is signed: /Users/sikgates/Library/Developer/Xcode/DerivedData/BrainLock-gojrjaofctxfwxeuhbjqxyvlfsjp/Build/Products/Debug-iphonesimulator/BrainLockWidget.appex/BrainLockWidget (in target 'BrainLock' from project 'BrainLock')
+warning: not stripping binary because it is signed: /Users/sikgates/Library/Developer/Xcode/DerivedData/BrainLock-gojrjaofctxfwxeuhbjqxyvlfsjp/Build/Products/Debug-iphonesimulator/BrainLockDeviceActivityReport.appex/BrainLockDeviceActivityReport (in target 'BrainLock' from project 'BrainLock')
+warning: not stripping binary because it is signed: /Users/sikgates/Library/Developer/Xcode/DerivedData/BrainLock-gojrjaofctxfwxeuhbjqxyvlfsjp/Build/Products/Debug-iphonesimulator/BrainLockDeviceActivityMonitor.appex/BrainLockDeviceActivityMonitor (in target 'BrainLock' from project 'BrainLock')

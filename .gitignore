@@ -1,0 +1,18 @@
+.DS_Store
+DerivedData/
+DerivedData*/
+BrainLock 20*/
+build/
+Build/
+TypecheckCache/
+*.ipa
+*.xcarchive
+*.dSYM
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+Config/Secrets.xcconfig
+*.p8
+*.p12
+*.cer
+*.mobileprovision
